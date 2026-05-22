@@ -10,7 +10,7 @@ Les trois services tournent dans un réseau bridge pokedex-net.
 
 Démarrage :
 
-docker compose up --build
+docker compose up --build -d
 
 Seeder au premier lancement :
 
@@ -52,5 +52,5 @@ Tout est dans .env à la racine du projet
 En cas de modifiaction d'un user ou mot de passe, il faut rebuild l'ensemble : 
 
 docker compose down -v
-docker compose up --build
+docker compose up --build -d
 docker compose exec api npm run seed
